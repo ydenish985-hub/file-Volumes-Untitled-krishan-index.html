@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Experience ❤️</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<audio class="bgMusic"id="bgMusic" src="Saiyaara.mp3" loop playsinline></audio>
+
+<!-- PAGE 0 : NAME INPUT -->
+<section id="page0" class="card active">
+  <h1>💌 Hey You</h1>
+  <p class="subtitle">What should I call the love of my life?</p>
+
+  <input id="loverName" class="name-input" placeholder="Enter your name 💖" />
+
+  <button class="btn accept" onclick="saveName()">Continue 💕</button>
+</section>
+
+<!-- PAGE 1 -->
+<section id="page1" class="card">
+  <h1 id="loveTitle"></h1>
+  <p class="subtitle">Will you accept my heart?</p>
+
+  <img class="media" src="image1.jpg" />
+
+  <div class="actions">
+    <button class="btn accept" onclick="showPage('page2')">Accept</button>
+    <button id="rejectBtn" class="btn reject">Reject</button>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="card">
+  <h1>💖 You Are My Smile</h1>
+  <p id="typeText" class="typewriter"></p>
+
+  <video class="media1" autoplay loop muted preload="auto">
+    <source src="video.mp4" type="video/mp4" />
+  </video>
+
+  <button class="btn accept" onclick="showPage('page3')">Next 💕</button>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="card">
+  <h1>💘 My Heart Is Yours</h1>
+  <p class="subtitle">Forever & Always</p>
+
+  <video class="media" autoplay loop muted preload="auto">
+    <source src="video3.mp4" type="video/mp4" />
+  </video>
+<audio class="bgMusic"id="bgMusic" src="vid.mp4" loop playsinline></audio>
+  <button class="btn accept" onclick="showPage('page4')">One Last 💗</button>
+</section>
+
+<!-- PAGE 4 : PROPOSAL -->
+<section id="page4" class="card">
+  <h1 class="glow">💍 Will You Be Mine?</h1>
+  <p class="subtitle">Forever starts with yes 💖</p>
+
+  <div class="actions">
+    <button class="btn accept" onclick="yesForever()">YES 💕</button>
+    <button id="rejectBtn2" class="btn reject">No 🙈</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
